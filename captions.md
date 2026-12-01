@@ -22,7 +22,7 @@ Bei Sternstunde bekommst du deinen persönlichen Lern-Coach: geduldig, ohne Druc
 ## Reel 3 – Eltern: „Hausaufgaben = Streit am Küchentisch?“
 Hausaufgaben = Streit am Küchentisch? 😩 Kennen viele Wiener Familien.
 
-Wir übernehmen das Lernen – ihr bleibt Familie. ❤️ Unsere Lehrkräfte kommen zu euch nach Hause (ohne Anfahrtskosten) oder unterrichten online. Ab der Volksschule, Geschwister bekommen 10 % Rabatt.
+Wir übernehmen das Lernen – ihr bleibt Familie. ❤️ Unsere Lehrkräfte kommen zu euch nach Hause (ohne Anfahrtskosten) oder unterrichten online. Von der Volksschule bis zur Matura, in ganz Wien.
 
 👉 Unverbindlich anfragen: stern-stunde.at (Link in Bio)
 
