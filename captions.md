@@ -63,3 +63,12 @@ Einzelstunde 35 €, mit Stundenpaketen günstiger (5 h 165 €, 10 h 310 €, 2
 👉 Alle Preise & Anfrage: stern-stunde.at (Link in Bio)
 
 #nachhilfe #nachhilfewien #wien #preise #elternwien #schule #mathe #lernen #sternstunde
+
+## 2026-12-01 – „POV: Morgen ist Mathe-Schularbeit“
+POV: Morgen ist Mathe-Schularbeit. 😱 Und dein Gehirn um 2 Uhr nachts: „Lade Mathe-Wissen … 3 %“
+
+Bei Sternstunde wird erklärt, bis es Klick macht – in deinem Tempo, ohne Druck. Einzeln bei dir zu Hause in Wien oder online.
+
+👉 Jetzt anfragen: stern-stunde.at (Link in Bio)
+
+#mathe #schularbeit #nachhilfewien #wien #schule #lernen #pov #mathenachhilfe #matheistcool #sternstunde
