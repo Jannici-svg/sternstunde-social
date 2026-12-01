@@ -1,0 +1,7 @@
+[
+ {"type":"hook","line1":"Nur 1 von 10","highlight":"schafft das!","emoji":"🤯"},
+ {"type":"card","badge":"DENKFALLE","emoji":"🍎🍎🍎","title":"Du hast 3 Äpfel und nimmst 2 weg.","question":"Wie viele Äpfel hast du?"},
+ {"type":"countdown","from":5},
+ {"type":"answer","answer":"2 Äpfel!","explain":"Du hast die 2 genommen – die gehören jetzt dir."},
+ {"type":"outro"}
+]
