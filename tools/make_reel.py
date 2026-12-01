@@ -65,14 +65,15 @@ body{{width:{W}px;height:{H}px;overflow:hidden;font-family:P,'Noto Color Emoji',
  transform:rotate(-3deg);box-shadow:8px 8px 0 #16205c;margin-bottom:50px}}
 .ring{{width:430px;height:430px;border-radius:50%;background:#fff;border:34px solid #ffd23f;
  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:230px;margin:60px 0}}
-.pill{{font-weight:800;font-size:48px;padding:22px 44px;border-radius:60px;margin:16px 0;
+.pill{{white-space:nowrap;font-weight:800;font-size:46px;padding:22px 44px;border-radius:60px;margin:16px 0;
  box-shadow:6px 6px 0 rgba(22,32,92,.85)}}
 .url{{font-weight:800;font-size:66px;background:#ffd23f;color:#16205c;padding:16px 44px;border-radius:24px;margin-top:70px}}
 .sub{{font-weight:500;font-size:52px;color:#fff;margin-top:40px}}
 """
 
 def e(s):
-    return html.escape(str(s or ""))
+    # Zeilenumbruch im Text mit "\n" erzwingen
+    return html.escape(str(s or "")).replace("\n", "<br>")
 
 def stars(seed, n=22):
     r = random.Random(seed)
@@ -117,7 +118,7 @@ def body(sc, extra=None):
         return ('<div style="font-size:260px;color:#ffd23f;line-height:1">★</div>'
                 '<div class="h1 w">Sternstunde</div>'
                 '<div class="h3" style="color:#ffd23f;font-size:56px">Nachhilfe in Wien</div>'
-                f'<div class="h3 w" style="margin-top:50px">{e(sc.get("tagline","Damit du wieder an dich glaubst."))}</div>'
+                f'<div class="h3 w" style="margin-top:50px">{e(sc.get("tagline","Damit du wieder\nan dich glaubst."))}</div>'
                 '<div class="url">stern-stunde.at</div>')
     raise ValueError(f"Unbekannter Szenentyp: {t}")
 
